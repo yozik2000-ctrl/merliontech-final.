@@ -1,0 +1,7 @@
+pandas>=2.2
+openpyxl>=3.1
+beautifulsoup4>=4.12
+lxml>=5.0
+json5>=0.9
+streamlit>=1.40
+plotly>=5.24
